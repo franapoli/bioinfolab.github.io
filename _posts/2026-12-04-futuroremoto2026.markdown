@@ -1,0 +1,28 @@
+---
+title: The Bioinformatics Lab at Futuro Remoto 2026
+layout: news
+img: futuroremoto2026.jpg
+thumbnail: futuroremoto2026.jpg
+category: news
+modal: false
+link: https://www.beneventogiornale.com/2026/12/04/futuro-remoto-fa-tappa-a-benevento-unisannio-apre-i-laboratori-della-ricerca-e-coinvolge-i-giovani-nella-costruzione-del-futuro/
+description: >
+  On December 4 our lab took part in the Benevento stop of Futuro Remoto,
+  the science festival promoted by Città della Scienza, now in its 40th
+  edition, hosted by UniSannio at the Complesso Sant'Agostino. Around 500
+  school students spent the morning among experiments, labs and meetings,
+  and many of them stopped by our stand to discover how bioinformatics
+  helps us understand living systems. In the photo, Antonio Ammendola
+  with some of our young visitors.
+# Italian version (shown on /it/; English is used where a field is missing)
+title_it: Il Laboratorio di Bioinformatica a Futuro Remoto 2026
+description_it: >
+  Il 4 dicembre il nostro laboratorio ha partecipato alla tappa beneventana
+  di Futuro Remoto, il festival della scienza promosso da Città della Scienza,
+  giunto alla sua quarantesima edizione e ospitato da UniSannio al Complesso
+  Sant'Agostino. Circa 500 studenti delle scuole hanno trascorso la mattinata
+  tra esperimenti, laboratori e incontri, e molti di loro si sono fermati al
+  nostro stand per scoprire come la bioinformatica ci aiuta a capire i
+  sistemi viventi. In foto, Antonio Ammendola con alcuni dei nostri giovani
+  visitatori.
+---
